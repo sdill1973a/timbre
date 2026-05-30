@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timbre"
+version = "0.1.0"
+description = "A voice instrument for fiction — restyle prose through any voice, direct a living ensemble, learn the writer's hand."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Scott Dill" }]
+keywords = ["fiction", "writing", "llm", "prose", "style", "creative-writing"]
+dependencies = ["requests>=2.25"]
+
+[project.urls]
+Homepage = "https://github.com/sdill1973a/timbre"
+
+[project.scripts]
+timbre = "timbre.cli:main"
+
+[tool.setuptools]
+packages = ["timbre"]

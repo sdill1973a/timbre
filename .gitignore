@@ -1,0 +1,10 @@
+# taste store (your kept takes — local + personal)
+.timbre/
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
